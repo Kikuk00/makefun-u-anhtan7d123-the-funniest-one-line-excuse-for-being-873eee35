@@ -1,6 +1,9 @@
+"""One-line excuse for being late to work (122 chars, gate is 1-140)."""
+
 import os
 
 LINE = "Sorry I'm late — my toddler hid my work shoes in the toilet, sat on the lid, and charged me one pancake for their release."
+assert 1 <= len(LINE) <= 140 and "\n" not in LINE
 
 
 def main():
